@@ -1,3 +1,17 @@
+---
+name: "05-prompt-mejorado.md"
+description: "Análisis y mejora del prompt (ejercicio 04)"
+creation: "2026-12-01 09:49:21.426896856 +0100"
+modified: "2026-12-01 09:54:40.333324974 +0100"
+status: "not_started"
+tags:
+  - "javascript"
+  - "javascript/curso"
+  - "javascript/js"
+  - "javascript/try-catch"
+  - "javascript/ejercicio/04"
+  - "javascript/requerimiento-y-especificacion"
+---
 # Análisis y mejora del prompt (ejercicio 04)
 
 ## Prompt original

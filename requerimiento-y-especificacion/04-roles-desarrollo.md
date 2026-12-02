@@ -1,3 +1,17 @@
+---
+name: "04-roles-desarrollo.md"
+description: "Roles para desarrollar la solución"
+creation: "2026-12-01 09:49:13.046709093 +0100"
+modified: "2026-12-01 09:49:13.046709093 +0100"
+status: "not_started"
+tags:
+  - "javascript"
+  - "javascript/curso"
+  - "javascript/js"
+  - "javascript/try-catch"
+  - "javascript/ejercicio/04"
+  - "javascript/requerimiento-y-especificacion"
+---
 # Roles para desarrollar la solución
 
 Roles que se asumirían para implementar el programa de `01-requerimiento.md`

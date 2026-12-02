@@ -1,3 +1,17 @@
+---
+name: "02-prompt-para-especificaciones.md"
+description: "Especificacion"
+creation: "2026-12-01 09:18:34.676035029 +0100"
+modified: "2026-12-01 09:41:31.556092131 +0100"
+status: "not_started"
+tags:
+  - "javascript"
+  - "javascript/curso"
+  - "javascript/js"
+  - "javascript/try-catch"
+  - "javascript/ejercicio/04"
+  - "javascript/requerimiento-y-especificacion"
+---
 # Especificacion
 
 ## Prompt usuario

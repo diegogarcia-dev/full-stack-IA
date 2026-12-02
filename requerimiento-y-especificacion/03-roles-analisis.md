@@ -1,3 +1,17 @@
+---
+name: "03-roles-analisis.md"
+description: "Roles para el análisis del requerimiento"
+creation: "2026-12-01 09:49:13.046709093 +0100"
+modified: "2026-12-01 09:49:13.046709093 +0100"
+status: "not_started"
+tags:
+  - "javascript"
+  - "javascript/curso"
+  - "javascript/js"
+  - "javascript/try-catch"
+  - "javascript/ejercicio/04"
+  - "javascript/requerimiento-y-especificacion"
+---
 # Roles para el análisis del requerimiento
 
 Roles asumidos para analizar en profundidad

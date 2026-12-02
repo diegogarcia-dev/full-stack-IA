@@ -1,3 +1,17 @@
+---
+name: "00-A-1-frontmatter-PROMPT.md"
+description: "Análisis y mejora del prompt: frontmatter para archivos Markdown"
+creation: "2026-12-01 10:32:41.473260495 +0100"
+modified: "2026-12-01 12:22:13.484453650 +0100"
+status: "not_started"
+tags:
+  - "javascript"
+  - "javascript/curso"
+  - "javascript/js"
+  - "javascript/try-catch"
+  - "javascript/ejercicio/04"
+  - "javascript/requerimiento-y-especificacion"
+---
 # Análisis y mejora del prompt: frontmatter para archivos Markdown
 
 ## Encargo original
